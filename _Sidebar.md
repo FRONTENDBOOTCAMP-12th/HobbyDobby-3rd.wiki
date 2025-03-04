@@ -7,13 +7,13 @@
 <details>
     <summary> 🗣 데일리 스크럼 </summary>
 
-- [3월 5일 수요일]()
+- [3월 5일 수요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250305-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
     <summary>🙋‍♂️ 주간 스프린트 회의</summary>  
     
-- [Week1]()
+- [Week1](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 </details>
 
 <details>
@@ -24,7 +24,7 @@
 
 ## Ground Rule
 
-- [코딩 컨벤션]()
-- [커밋 컨벤션]()
+- [코딩 컨벤션](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [커밋 컨벤션](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## ETC
