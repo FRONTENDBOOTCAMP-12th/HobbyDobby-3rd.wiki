@@ -1,4 +1,4 @@
-# [Home](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+# [Home](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki)
 
 ## [Product Backlog](https://github.com/orgs/FRONTENDBOOTCAMP-12th/projects/27)
 
