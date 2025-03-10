@@ -10,6 +10,7 @@
 - [3월 5일 수요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250305-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 6일 목요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250306-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 7일 금요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250307-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 10일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250310-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
