@@ -11,9 +11,10 @@
 - [3월 6일 목요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250306-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 7일 금요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250307-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [3월 10일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250310-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [3월 11일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250311-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [3월 12일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250312-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [3월 13일 월요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250313-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 11일 화요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250311-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 12일 수요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250312-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 13일 목요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250313-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [3월 14일 금요일](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/250314-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 <details>
@@ -21,12 +22,14 @@
     
 - [Week1](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [Week2](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [Week3](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 </details>
 
 <details>
     <summary>🤦‍♂️ 주간 스프린트 회고</summary>
 
 - [Week1](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [Week2](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 </details>
 
 ## Ground Rule
