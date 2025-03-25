@@ -26,7 +26,7 @@
 <details>
     <summary>🙋‍♂️ 주간 스프린트 회의</summary>  
     
-- [Week1](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- Week1
 - [Week2](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [Week3](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 - [Week4](https://github.com/FRONTENDBOOTCAMP-12th/HobbyDobby-3rd/wiki/Week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
